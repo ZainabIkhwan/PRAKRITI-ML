@@ -1,13 +1,17 @@
 services:
-  - type: static
-    name: prakriti-ml-static-site
+  - type: web
+    name: prakriti-ml-app
+    runtime: static
+    buildCommand: echo "No build required"
     staticPublishPath: .
-    buildCommand: ""
     pullRequestPreviewsEnabled: true
     autoDeploy: true
     routes:
       - type: redirect
         source: /
+        destination: /index_bootstrap.html
+      - type: rewrite
+        source: /*
         destination: /index_bootstrap.html
     headers:
       - path: /*
