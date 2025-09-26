@@ -1,0 +1,70 @@
+{
+  "dosha": "pitta+kapha",
+  "probabilities": {
+    "Kapha": 0.05965401330188663,
+    "Pitta": 0.036928693748666065,
+    "Vata": 0.021744812346812626,
+    "pitta+kapha": 0.6328844300383856,
+    "vata+kapha": 0.14850280429461488,
+    "vata+pitta": 0.10028524626963421
+  },
+  "confidence": 0.6328844300383856,
+  "individual_predictions": {
+    "rf": {
+      "Kapha": 0.12,
+      "Pitta": 0.07,
+      "Vata": 0.02,
+      "pitta+kapha": 0.35,
+      "vata+kapha": 0.33,
+      "vata+pitta": 0.11
+    },
+    "gb": {
+      "Kapha": 1.5404358207038435e-07,
+      "Pitta": 8.852991313962779e-06,
+      "Vata": 0.00014848181352339042,
+      "pitta+kapha": 0.9495027774907108,
+      "vata+kapha": 0.049440380637945994,
+      "vata+pitta": 0.0008993530229237302
+    },
+    "svm": {
+      "Kapha": 0.05896188586207782,
+      "Pitta": 0.04077722825468423,
+      "Vata": 0.045085955226914484,
+      "pitta+kapha": 0.5991505126244457,
+      "vata+kapha": 0.06606803224589863,
+      "vata+pitta": 0.18995638578597893
+    }
+  },
+  "timestamp": "2025-09-17T20:19:13.801736",
+  "user_inputs": {
+    "Body Size": "Large",
+    "Body Weight": "Heavy - difficulties in losing weight",
+    "Height": "Tall",
+    "Bone Structure": "Large, broad shoulders , heavy bone structure",
+    "Complexion": "Dark-Complexion, tans easily",
+    "General feel of skin": "Smooth and warm, oily T-zone",
+    "Texture of Skin": "Oily",
+    "Hair Color": "Black/Brown,dull",
+    "Appearance of Hair": "Straight, oily",
+    "Shape of face": "Large, round, full",
+    "Eyes": "Medium-sized, penetrating, light-sensitive eyes",
+    "Eyelashes": "Moderate eyelashes",
+    "Blinking of Eyes": "More or less stable",
+    "Cheeks": "Rounded, Plump",
+    "Nose": "Rounded, Large open nostrils",
+    "Teeth and gums": "Big, White, Strong teeth, Healthy gums",
+    "Lips": "Lips are soft, medium-sized",
+    "Nails": "Sharp, Flexible, Pink, Lustrous",
+    "Appetite": "Strong, Unbearable",
+    "Liking tastes": "Sweet / Sour / Salty",
+    "Metabolism Type": "fast",
+    "Climate Preference": "cool",
+    "Stress Levels": "moderate",
+    "Sleep Patterns": "moderate",
+    "Dietary Habits": "omnivorous",
+    "Physical Activity Level": "moderate",
+    "Water Intake": "moderate",
+    "Digestion Quality": "strong",
+    "Skin Sensitivity": "sensitive"
+  }
+}

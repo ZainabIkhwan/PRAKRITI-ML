@@ -1,0 +1,15 @@
+services:
+  - type: static
+    name: prakriti-ml-static-site
+    staticPublishPath: .
+    buildCommand: ""
+    pullRequestPreviewsEnabled: true
+    autoDeploy: true
+    routes:
+      - type: redirect
+        source: /
+        destination: /index_bootstrap.html
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=600
